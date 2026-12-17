@@ -1,0 +1,9 @@
+{
+  "identities": [
+    {
+      "name": "mini-app",
+      "credentials": [{ "accessKey": "demo", "secretKey": "demo12345" }],
+      "actions": ["Admin", "Read", "Write", "List"]
+    }
+  ]
+}
